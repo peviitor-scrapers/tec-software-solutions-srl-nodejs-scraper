@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. GHERLA, STR. HĂŞDAŢII, NR.12 |
 | Website | [https://wearetec.com](https://wearetec.com) |
 | Careers | [https://wearetec.com/careers/](https://wearetec.com/careers/) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (6)
+## Current Job Listings (3)
 
-_Generated: 2026-12-03T06:44:17.507Z_
+_Generated: 2026-12-04T14:34:15.584Z_
 
 ### Business Development Representative - US REGION
 
@@ -33,27 +33,6 @@ _Generated: 2026-12-03T06:44:17.507Z_
 ### Technical Team Lead Fullstack Developer
 
 - **URL:** [https://tecss.bamboohr.com/careers/80](https://tecss.bamboohr.com/careers/80)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca, România
-- **Status:** scraped
-
-### Internship Fullstack Developer
-
-- **URL:** [https://tecss.bamboohr.com/careers/81](https://tecss.bamboohr.com/careers/81)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca, România
-- **Status:** scraped
-
-### Internship QA
-
-- **URL:** [https://tecss.bamboohr.com/careers/82](https://tecss.bamboohr.com/careers/82)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca, România
-- **Status:** scraped
-
-### Internship Devops
-
-- **URL:** [https://tecss.bamboohr.com/careers/83](https://tecss.bamboohr.com/careers/83)
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca, România
 - **Status:** scraped
