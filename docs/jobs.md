@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. GHERLA, STR. HĂŞDAŢII, NR.12 |
 | Website | [https://wearetec.com](https://wearetec.com) |
 | Careers | [https://wearetec.com/careers/](https://wearetec.com/careers/) |
-| Last Scraped | 2026-12-04 |
+| Last Scraped | 2026-12-05 |
 
 ## Current Job Listings (3)
 
-_Generated: 2026-12-04T14:34:15.584Z_
+_Generated: 2026-12-05T15:25:11.294Z_
 
 ### Business Development Representative - US REGION
 
