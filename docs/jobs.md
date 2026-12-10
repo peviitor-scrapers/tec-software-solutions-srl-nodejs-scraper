@@ -10,25 +10,11 @@
 | Location | JUD. CLUJ, MUN. GHERLA, STR. HĂŞDAŢII, NR.12 |
 | Website | [https://wearetec.com](https://wearetec.com) |
 | Careers | [https://wearetec.com/careers/](https://wearetec.com/careers/) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
-## Current Job Listings (3)
+## Current Job Listings (1)
 
-_Generated: 2026-12-09T20:20:37.456Z_
-
-### Business Development Representative - US REGION
-
-- **URL:** [https://tecss.bamboohr.com/careers/75](https://tecss.bamboohr.com/careers/75)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
-
-### Business Development Representative - CANADA REGION
-
-- **URL:** [https://tecss.bamboohr.com/careers/76](https://tecss.bamboohr.com/careers/76)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
+_Generated: 2026-12-10T22:14:43.647Z_
 
 ### Technical Team Lead Fullstack Developer
 
