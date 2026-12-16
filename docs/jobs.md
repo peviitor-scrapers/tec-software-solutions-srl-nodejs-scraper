@@ -14,7 +14,7 @@
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-16T02:05:51.781Z_
+_Generated: 2026-12-16T16:55:24.356Z_
 
 ### Technical Team Lead Fullstack Developer
 
