@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. GHERLA, STR. HĂŞDAŢII, NR.12 |
 | Website | [https://wearetec.com](https://wearetec.com) |
 | Careers | [https://wearetec.com/careers/](https://wearetec.com/careers/) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-21T14:43:30.338Z_
+_Generated: 2026-12-22T13:45:05.601Z_
 
 ### Technical Team Lead Fullstack Developer
 
